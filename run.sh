@@ -13,7 +13,7 @@ usage() {
   echo "Usage: bash $0 -g <gpus> -d <true/false>" 1>&2
   exit 1
 }
-
+chmod +x ${SCRIPTROOT}/../rl_docker/setup.sh
 while getopts "g:d:" opt; do
   case $opt in
     g)
